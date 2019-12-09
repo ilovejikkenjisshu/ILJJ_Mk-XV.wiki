@@ -89,7 +89,7 @@ public class LoadSceneButton : MonoBehaviour
 
 ### 関数(クラス)の仕様
 
-* SimpleStageManager
+#### SimpleStageManager
   * Player[] Stage.GetPlayers()
     * プレイヤーを呼び出す
   * Square[] Stage.GetSquares()
@@ -99,11 +99,11 @@ public class LoadSceneButton : MonoBehaviour
   * void Update()
     * 毎フレーム行う処理
 
-* GameMmanager
+#### GameMmanager
   * GameManager(Stage stage)
     * プレイヤーとマスを呼び出す
 
-* Player
+#### Player
   * string GetName()
     * プレイヤー名を返す
   * void Start()
@@ -111,7 +111,7 @@ public class LoadSceneButton : MonoBehaviour
   * void Update()
     * 毎フレーム行う処理
 
-* NormalSquare
+#### NormalSquare
   * List<Square> GetNext()
     * 進行可能なマスを返す
   * void Start()
@@ -119,13 +119,13 @@ public class LoadSceneButton : MonoBehaviour
   * void Update()
     * 毎フレーム行う処理
 
-* Square
+#### Square
   * void GenerateGuideArrow()
     * 進行可能なマスを矢印で繋ぐ
   * void Start()
     * 初期化処理
 
-* LoadSceneButton
+#### LoadSceneButton
   * LoadTargetScene()
     * シーンを呼び出す
 
