@@ -99,7 +99,7 @@ public class LoadSceneButton : MonoBehaviour
   * void Update()
     * 毎フレーム行う処理
 
-#### GameMmanager
+#### GameManager
   * GameManager(Stage stage)
     * プレイヤーとマスを呼び出す
 
